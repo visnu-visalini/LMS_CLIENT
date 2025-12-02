@@ -1,0 +1,69 @@
+body{
+  margin:0;
+  padding:0;
+  background-image: url('https://png.pngtree.com/background/20250108/original/pngtree-soft-olive-watercolor-texture-beautiful-abstract-green-background-picture-image_13396303.jpg');
+
+.headings{
+height: 100px;
+width: 1180px;
+display: flex;
+align-items: top;
+justify-content: center;
+font-size: 30px;
+color: darkolivegreen;
+background-color: lightgoldenrodyellow;
+border-bottom: olive 2px solid;
+padding:10px 25px 10px 25px;
+
+}
+
+.info{
+  height:45px;
+  width:550px;
+  gap:55px;
+  display: flex;
+  align-items: bottom;
+  justify-content: bottom;
+  font-size: 30px;
+  color: olive;
+}
+
+.Container{
+  height: 250;
+  width: 500px;
+  background-color: lightgoldenrodyellow;
+  border: solid 2px darkolivegreen;
+  margin:auto;
+  padding:auto;
+  display: flex;
+  align-items: bottom;
+  justify-content: bottom;  
+  flex-direction: column;
+  box shadow: 5px 10px 18px;
+  margin-top: 50px;
+  
+}
+
+.button{
+  background-color:olive;
+  color:antiquewhite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.footer-content{
+  height:50px;
+  width: 1180px;
+  display: flex;
+  align-items: bottom;
+  justify-content:center;
+  background-color: lightgoldenrodyellow;
+  border-top: olive 2px solid;
+  color: darkolivegreen;
+  font-size: 24px;
+  padding:10px 25px 10px 25px;
+  margin-top: 125px;
+}
